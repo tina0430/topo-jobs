@@ -1,0 +1,67 @@
+# ─────────────────────────────────────────────────────────
+# Private decision records — never commit
+# Personal context lives here. Public versions are in docs/adr/
+# ─────────────────────────────────────────────────────────
+docs/adr_private/
+**/adr_private/
+*_private.md
+*.private.md
+
+# Local config — may contain absolute paths or personal info
+*.local.json
+*.local.yaml
+*.local.yml
+.env
+.env.*
+!.env.example
+
+# User profile and rules (differs per user)
+profile.yaml
+profile.yml
+rules.yaml
+rules.yml
+companies.yaml
+companies.yml
+
+# Credentials
+*.pem
+*.key
+credentials*
+secrets*
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+data/
+dumps/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+dist/
+build/
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Editor
+.idea/
+*.iml
+.vscode/
+*.swp
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# AI tool local settings
+.claude/settings.local.json
