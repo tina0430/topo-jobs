@@ -7,6 +7,10 @@ docs/adr_private/
 *_private.md
 *.private.md
 
+# Research and spikes — working notes, not product
+# May contain location, market, and personal targeting details
+research/
+
 # Local config — may contain absolute paths or personal info
 *.local.json
 *.local.yaml
