@@ -1,0 +1,50 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(~/Projects/**)",
+      "Edit(~/Projects/**)",
+      "Write(~/Projects/**)",
+
+      "Read(~/Documents/**)",
+      "Edit(~/Documents/**)",
+      "Write(~/Documents/**)",
+
+      "Read(~/Downloads/**)",
+      "Edit(~/Downloads/**)",
+      "Write(~/Downloads/**)",
+
+      "Read(~/Desktop/**)",
+      "Edit(~/Desktop/**)",
+      "Write(~/Desktop/**)",
+
+      "Read(~/Movies/**)",
+      "Read(~/Music/**)",
+      "Read(~/Pictures/**)",
+
+      "Read(~/.ssh/**)",
+      "Read(~/.aws/**)",
+      "Read(~/.gnupg/**)",
+      "Read(~/.config/**)",
+      "Read(~/Library/Keychains/**)",
+      "Read(~/Library/Application Support/**)",
+      "Read(~/Library/Cookies/**)",
+
+      "Edit(//Library/Application Support/ClaudeCode/**)",
+      "Write(//Library/Application Support/ClaudeCode/**)",
+      "Read(//Library/Application Support/ClaudeCode/**)",
+
+      "Bash(sudo:*)",
+      "Bash(chmod:*)",
+      "Bash(chown:*)",
+      "Bash(security:*)",
+      "Bash(defaults write:*)",
+      "Bash(launchctl:*)",
+      "Bash(crontab:*)",
+      "Bash(nc:*)",
+      "Bash(ncat:*)",
+      "Bash(scp:*)",
+      "Bash(rsync:*)",
+      "Bash(ssh:*)"
+    ]
+  }
+}
