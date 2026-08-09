@@ -91,11 +91,13 @@ docs/
 ├── adr/                    설계 결정 기록
 ├── adr_private/            비공개 — 결정에 이른 사적 경위
 ├── design.md               현재 설계
+├── security.md             개발 환경 보안 설정 운영 안내 (ADR-003이 참조)
 ├── backlog.md              나중에 할지도 모르는 일
 ├── backlog_private.md      비공개 — 개인 목적 항목
 ├── questions.md            아직 답을 모르는 것
 ├── questions_private.md    비공개
-└── glossary.md             도메인 용어
+├── glossary.md             도메인 용어
+└── writing-guide_private.md    비공개 — 문서 작성 규칙과 문체
 ```
 
 `*_private` 는 `.gitignore` 처리되어 있다. 사적인 내용은 반드시 이쪽에 쓴다.

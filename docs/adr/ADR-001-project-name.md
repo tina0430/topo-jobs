@@ -86,6 +86,8 @@ Whether to climb is the user's call. That is the right posture for an open sourc
 Whether the CLI command should be `topo` or `topo-jobs`. 
 The package name and the executable name can differ, but a different `topo` on the user's system would collide. → backlog
 
+→ Resolved 2026-07-30: `topo`. No common binary of that name collides in practice. See design.md.
+
 ## Outcome
 
 (to be filled in later — how this name actually worked out)
