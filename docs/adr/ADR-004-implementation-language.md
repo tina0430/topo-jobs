@@ -54,7 +54,7 @@ Python도 mypy로 같은 검사를 할 수 있지만 CI로 강제해야 돌고, 
 
 ## 따라오는 결정
 
-실행 셸은 [ADR-005](ADR-005-execution-shell.md), 저장소는 [ADR-006](ADR-006-storage.md). 
+실행 셸은 [ADR-005](ADR-005-execution-shell.md), 저장소는 [ADR-008](ADR-008-storage.md). 
 빌드 도구는 Maven으로 정했다([`design.md`](../design.md)). CLI 라이브러리, 배포 경로, 영속성 접근 방식은 [`questions.md`](../questions.md)에 남아 있다.
 
 ## 결과
